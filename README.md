@@ -42,4 +42,4 @@ sovity EDC CEは、別途指定されている部分を除き、Elastic License 
 
 sovity由来の設定ファイルには元のライセンスが適用されます。関連するライセンスおよび著作権表示は [`licenses/`](licenses/) を参照してください。
 
-本リポジトリで追加した実装については、現時点では別途ライセンスを明示していません。
+本リポジトリの独自実装（`provider-data-server/`、`consumer-data-server/`、`run/check-data-servers.sh`）は [MIT License](licenses/MIT-LICENSE) の下で提供します。sovity由来の設定ファイルや第三者のソフトウェアにはMIT Licenseを適用せず、それぞれの元のライセンスを維持します。
